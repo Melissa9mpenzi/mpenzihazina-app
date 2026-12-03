@@ -24,4 +24,7 @@ flutter run -d chrome --dart-define=API_BASE=http://localhost:8000
 The API allows localhost origins for development. Configure `CORS_ORIGINS` on the API with
 the exact frontend origin when deploying the web app.
 
-For a real phone or release APK, use the deployed HTTPS API URL in `API_BASE`. The generated Android manifest includes internet access for API requests.
+Release builds use the deployed HTTPS API by default. Override `API_BASE` with
+`--dart-define=API_BASE=https://your-api.example.com` when building for another environment.
+Debug builds keep the local emulator/web API defaults above. The generated Android manifest
+includes internet access for API requests.

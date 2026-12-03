@@ -4,7 +4,11 @@ import 'package:flutter/foundation.dart';
 
 const apiBase = String.fromEnvironment(
   'API_BASE',
-  defaultValue: kIsWeb ? 'http://localhost:8000' : 'http://10.0.2.2:8000',
+  defaultValue: kReleaseMode
+      ? 'https://mpenzihazina-api.onrender.com'
+      : kIsWeb
+          ? 'http://localhost:8000'
+          : 'http://10.0.2.2:8000',
 );
 const _storage = FlutterSecureStorage();
 
