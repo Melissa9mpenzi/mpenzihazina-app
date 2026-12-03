@@ -1,0 +1,35 @@
+name: mpenzi_hazina
+description: Every contribution, counted with care.
+publish_to: none
+version: 0.1.0+1
+
+environment:
+  sdk: ">=3.3.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  dio: ^5.7.0
+  flutter_secure_storage: ^9.2.2
+  intl: ^0.19.0
+  share_plus: ^10.0.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^4.0.0
+  flutter_launcher_icons: ^0.14.4
+
+flutter_launcher_icons:
+  android: true
+  ios: true
+  image_path: "assets/brand/app-icon-1024.png"
+  adaptive_icon_background: "#F8F5EF"
+  adaptive_icon_foreground: "assets/brand/adaptive-foreground-1024.png"
+  remove_alpha_ios: true
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/brand/
